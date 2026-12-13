@@ -56,18 +56,28 @@ ready:
 	cd pkg && npm pack --dry-run
 	cd pkg && npx jsr publish --dry-run
 
-# Bump version (major, minor, patch) or set specific version
-version bump_or_version:
+# Follow the pinned Ruff release. Use --dry-run to preview the local version and tag.
+version requested="":
 	#!/usr/bin/env bash
-	if [[ "{{bump_or_version}}" =~ ^(major|minor|patch)$ ]]; then
-		cargo set-version --bump "{{bump_or_version}}"
-	else
-		cargo set-version "{{bump_or_version}}"
+	set -euo pipefail
+	requested={{quote(requested)}}
+	if [[ "$requested" == --dry-run ]]; then
+		exec node ./scripts/ruff_version.mjs --dry-run
 	fi
 
-	VERSION=$(cargo pkgid | sed 's/.*[#@]//')
-	node ./scripts/sync_version.mjs "${VERSION}"
+	version=$(node ./scripts/ruff_version.mjs "$requested")
+	if git show-ref --quiet --verify "refs/tags/v$version"; then
+		echo "Tag v$version already exists" >&2
+		exit 1
+	fi
 
-	git add -A
-	git commit -m "${VERSION}"
-	git tag -a "v${VERSION}" -m "${VERSION}"
+	files=(Cargo.toml Cargo.lock package.json jsr.jsonc)
+	if ! git diff --quiet HEAD -- "${files[@]}"; then
+		echo "Commit pending changes to the version files first" >&2
+		exit 1
+	fi
+
+	cargo set-version "$version"
+	node ./scripts/sync_version.mjs "$version"
+	git commit -m "$version" -- "${files[@]}"
+	git tag -a "v$version" -m "$version"
