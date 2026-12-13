@@ -725,7 +725,7 @@ t"{t'''other " '''}"
 t'{1: hy "user"}'
 t'{1:hy "user"}'
 t'{1: abcd "{1}" }'
-t'{1: abcd "{'aa'}" }'
+t'{1: abcd "{"aa"}" }'
 t'{1=: "abcd {'aa'}}'
 t"{x:a{z:hy \"user\"}} '''"
 
