@@ -83,6 +83,9 @@ jobs:
               with:
                   name: build
                   path: pkg/
+            - name: Install production dependencies
+              working-directory: pkg
+              run: npm install --omit=dev --ignore-scripts --no-package-lock
             - name: Publish
               working-directory: pkg
               run: npx jsr publish --allow-dirty
