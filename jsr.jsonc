@@ -7,7 +7,8 @@
 		"./esm": "./ruff_fmt_esm.js",
 		"./node": "./ruff_fmt_node.js",
 		"./bundler": "./ruff_fmt.js",
-		"./web": "./ruff_fmt_web.js"
+		"./web": "./ruff_fmt_web.js",
+		"./factory": "./ruff_fmt_factory.js"
 	},
 	"publish": {
 		"include": [

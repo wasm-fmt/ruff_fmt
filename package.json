@@ -28,10 +28,10 @@
 		"access": "public"
 	},
 	"dependencies": {
-		"@wasm-fmt/runtime": "0.0.1"
+		"@wasm-fmt/runtime": "0.2.1"
 	},
 	"devDependencies": {
-		"@wasm-fmt/bindgen": "0.0.1"
+		"@wasm-fmt/bindgen": "0.2.1"
 	},
 	"scripts": {
 		"build:bindings": "wasm-fmt-bindgen"
@@ -66,7 +66,12 @@
 			"types": "./ruff_fmt_vite.d.ts",
 			"default": "./ruff_fmt_vite.js"
 		},
+		"./factory": {
+			"types": "./ruff_fmt_factory.d.ts",
+			"default": "./ruff_fmt_factory.js"
+		},
 		"./wasm": "./ruff_fmt_bg.wasm",
+		"./component": "./ruff_fmt.component.wasm",
 		"./package.json": "./package.json",
 		"./*": "./*"
 	},

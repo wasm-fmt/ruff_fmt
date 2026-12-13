@@ -28,14 +28,9 @@ test-wasm: test-node test-deno test-bun
 [group('test')]
 test-all: test-rust test-wasm
 
-[unix]
 build:
-	cargo build --target wasm32-unknown-unknown --release
-	npm run build:bindings
-
-[windows]
-build:
-	cargo build --target wasm32-unknown-unknown --release
+	cargo build --locked --target wasm32-unknown-unknown --release
+	wasm-fmt-component build target/wasm32-unknown-unknown/release/ruff_fmt.wasm target/ruff_fmt_bg.wasm
 	npm run build:bindings
 
 fmt:
