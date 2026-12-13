@@ -7,7 +7,7 @@
 		{
 			"groupName": "ruff dependencies",
 			"matchManagers": ["cargo"],
-			"matchPackageNames": ["astral-sh/ruff"]
+			"matchPackageNames": ["ruff_formatter", "ruff_python_formatter", "ruff_text_size"]
 		}
 	]
 }

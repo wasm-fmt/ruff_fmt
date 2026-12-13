@@ -873,7 +873,8 @@ checksum = "dc897dd8d9e8bd1ed8cdad82b5966c3e0ecae09fb1907d58efaa013543185d0a"
 [[package]]
 name = "ruff_annotate_snippets"
 version = "0.0.24"
-source = "git+https://github.com/astral-sh/ruff.git?tag=0.17.7#68ee7e86ace3143d849d0b76b1e62da668a8dc91"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "0df606a30bd9110739146c94ef44c145c449c57b55f9cf7a10d5e535c63ec266"
 dependencies = [
  "anstyle",
  "memchr",
@@ -883,7 +884,8 @@ dependencies = [
 [[package]]
 name = "ruff_cache"
 version = "0.0.24"
-source = "git+https://github.com/astral-sh/ruff.git?tag=0.17.7#68ee7e86ace3143d849d0b76b1e62da668a8dc91"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "750317db9402be1f93bdb7a8ecd7af00bf0b050f8689c1d744ef2ee355f1c9a2"
 dependencies = [
  "char_str",
  "filetime",
@@ -897,7 +899,8 @@ dependencies = [
 [[package]]
 name = "ruff_db"
 version = "0.0.24"
-source = "git+https://github.com/astral-sh/ruff.git?tag=0.17.7#68ee7e86ace3143d849d0b76b1e62da668a8dc91"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "10b044d90f7fe7fa663d425213e6901390729cb1f868679765681b6a71fb6d17"
 dependencies = [
  "anstyle",
  "arc-swap",
@@ -934,7 +937,8 @@ dependencies = [
 [[package]]
 name = "ruff_diagnostics"
 version = "0.0.24"
-source = "git+https://github.com/astral-sh/ruff.git?tag=0.17.7#68ee7e86ace3143d849d0b76b1e62da668a8dc91"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "8d19dd8d11393201ed46715f9cc6c55410b3f324e3eb6615a00bcc44e0c21281"
 dependencies = [
  "get-size2",
  "is-macro",
@@ -957,7 +961,8 @@ dependencies = [
 [[package]]
 name = "ruff_formatter"
 version = "0.0.24"
-source = "git+https://github.com/astral-sh/ruff.git?tag=0.17.7#68ee7e86ace3143d849d0b76b1e62da668a8dc91"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "4392873cbcf0c0b869a5a7ea96dd33595465013da6a57c21697e29bb35608622"
 dependencies = [
  "drop_bomb",
  "ruff_cache",
@@ -973,7 +978,8 @@ dependencies = [
 [[package]]
 name = "ruff_macros"
 version = "0.0.24"
-source = "git+https://github.com/astral-sh/ruff.git?tag=0.17.7#68ee7e86ace3143d849d0b76b1e62da668a8dc91"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "b16d91c807f3a38a6a551f2b6b7a09b2451ef11e14162eba5a5ccb1922743405"
 dependencies = [
  "heck",
  "itertools",
@@ -987,7 +993,8 @@ dependencies = [
 [[package]]
 name = "ruff_memory_usage"
 version = "0.0.24"
-source = "git+https://github.com/astral-sh/ruff.git?tag=0.17.7#68ee7e86ace3143d849d0b76b1e62da668a8dc91"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "6f1d8518b9b5a448410ac341a0e052a0c83fe372c3a04a0898d24c4a233c5e5e"
 dependencies = [
  "get-size2",
 ]
@@ -995,7 +1002,8 @@ dependencies = [
 [[package]]
 name = "ruff_notebook"
 version = "0.0.24"
-source = "git+https://github.com/astral-sh/ruff.git?tag=0.17.7#68ee7e86ace3143d849d0b76b1e62da668a8dc91"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "a61747b132b2587168503751c83cb7406ef4162b32fa2a1fd2111a2883308e74"
 dependencies = [
  "anyhow",
  "rand",
@@ -1011,7 +1019,8 @@ dependencies = [
 [[package]]
 name = "ruff_python_ast"
 version = "0.0.24"
-source = "git+https://github.com/astral-sh/ruff.git?tag=0.17.7#68ee7e86ace3143d849d0b76b1e62da668a8dc91"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "f9d603034f56e387f9a04e6632e8ceb702b5e1e3df759f9db5a04fca4afa7e3a"
 dependencies = [
  "aho-corasick",
  "arrayvec",
@@ -1034,7 +1043,8 @@ dependencies = [
 [[package]]
 name = "ruff_python_formatter"
 version = "0.0.24"
-source = "git+https://github.com/astral-sh/ruff.git?tag=0.17.7#68ee7e86ace3143d849d0b76b1e62da668a8dc91"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "727ec0daa49915450662b4003c6c25c05dc9a8b7de78d88fd20fab3c780deb1c"
 dependencies = [
  "anyhow",
  "clap",
@@ -1063,7 +1073,8 @@ dependencies = [
 [[package]]
 name = "ruff_python_parser"
 version = "0.0.24"
-source = "git+https://github.com/astral-sh/ruff.git?tag=0.17.7#68ee7e86ace3143d849d0b76b1e62da668a8dc91"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "98ed286258bfd1c16967148e3dc46a74a0f13b92ebfb1d88e373aca6e39ef92f"
 dependencies = [
  "bitflags",
  "bstr",
@@ -1085,7 +1096,8 @@ dependencies = [
 [[package]]
 name = "ruff_python_trivia"
 version = "0.0.24"
-source = "git+https://github.com/astral-sh/ruff.git?tag=0.17.7#68ee7e86ace3143d849d0b76b1e62da668a8dc91"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "b43ad950e14f9d4641b5b4979ac51889fdabb902b99590fb0370eb24d1f79881"
 dependencies = [
  "bstr",
  "itertools",
@@ -1100,7 +1112,8 @@ dependencies = [
 [[package]]
 name = "ruff_source_file"
 version = "0.0.24"
-source = "git+https://github.com/astral-sh/ruff.git?tag=0.17.7#68ee7e86ace3143d849d0b76b1e62da668a8dc91"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "023f10efbf5cdb395b0794b14b774c3b75e7ef2b4202c6f9708330e44a1c3c14"
 dependencies = [
  "get-size2",
  "memchr",
@@ -1111,7 +1124,8 @@ dependencies = [
 [[package]]
 name = "ruff_text_size"
 version = "0.0.24"
-source = "git+https://github.com/astral-sh/ruff.git?tag=0.17.7#68ee7e86ace3143d849d0b76b1e62da668a8dc91"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "303f0698eece273e8758581b4d6153d0e8e71c06d29ded78ec37db8c87a97ceb"
 dependencies = [
  "get-size2",
  "serde",
@@ -1120,7 +1134,8 @@ dependencies = [
 [[package]]
 name = "ruff_unicode_names2"
 version = "0.0.24"
-source = "git+https://github.com/astral-sh/ruff.git?tag=0.17.7#68ee7e86ace3143d849d0b76b1e62da668a8dc91"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "11b0759bd5549be38af39efac365b93019282e4bb7a8604312988703c761c483"
 dependencies = [
  "phf",
  "ruff_unicode_names2_generator",
@@ -1129,7 +1144,8 @@ dependencies = [
 [[package]]
 name = "ruff_unicode_names2_generator"
 version = "0.0.24"
-source = "git+https://github.com/astral-sh/ruff.git?tag=0.17.7#68ee7e86ace3143d849d0b76b1e62da668a8dc91"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "e33f9aa49f86a618035fab1624f21b0582f676422d22a417a50108c8e737e707"
 dependencies = [
  "phf_codegen",
  "rand",
@@ -1437,7 +1453,8 @@ dependencies = [
 [[package]]
 name = "ty_static"
 version = "0.0.24"
-source = "git+https://github.com/astral-sh/ruff.git?tag=0.17.7#68ee7e86ace3143d849d0b76b1e62da668a8dc91"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "baa025f4d276593fa3e2d8abe11a74836f0ffa97430ef532a079a39852befe1c"
 dependencies = [
  "ruff_macros",
 ]
