@@ -65,7 +65,8 @@ jobs:
               run: npm publish --provenance
 
     publish-jsr:
-        if: startsWith(github.ref, 'refs/tags/v')
+        # https://github.com/denoland/deno/issues/37171
+        if: ${{ false }}
         runs-on: ubuntu-latest
         permissions:
             contents: read
