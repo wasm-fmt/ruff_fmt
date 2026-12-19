@@ -28,7 +28,7 @@
 		"access": "public"
 	},
 	"dependencies": {
-		"@wasm-fmt/runtime": "0.2.1"
+		"@wasm-fmt/runtime": "0.2.2"
 	},
 	"devDependencies": {
 		"@wasm-fmt/bindgen": "0.2.2"
