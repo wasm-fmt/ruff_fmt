@@ -12,7 +12,7 @@ version     = "0.17.7"
 
 
 [dependencies]
-bridge               = { package = "wasm-fmt-fdk", version = "=0.2.1" }
+bridge               = { package = "wasm-fmt-fdk", version = "=0.2.2" }
 ruff_formatter        = "=0.0.25"
 ruff_python_formatter = "=0.0.25"
 ruff_text_size        = "=0.0.25"

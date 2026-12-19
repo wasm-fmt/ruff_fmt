@@ -1595,9 +1595,9 @@ dependencies = [
 
 [[package]]
 name = "wasm-fmt-fdk"
-version = "0.2.1"
+version = "0.2.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "360b08ad09dcf0d23942b9d9c351ad9e6aeb6fdabf19e07fdf5be6e5eb1bdf8d"
+checksum = "6647acb9aa261b42c59dac49e65d6d6bd746e257b44b9658e4337ff61874777f"
 dependencies = [
  "wasm-fmt-fdk-macros",
  "wasm-fmt-wit",
@@ -1605,9 +1605,9 @@ dependencies = [
 
 [[package]]
 name = "wasm-fmt-fdk-macros"
-version = "0.2.1"
+version = "0.2.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "6f7ca7c237716d991ed096015ce6880625cfb5a41ce9c9bc4751266945e4d76d"
+checksum = "8465781417709b6891c3066d4bdf003d8338db02a5c763cc59f88c80448cfe6c"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -1616,9 +1616,9 @@ dependencies = [
 
 [[package]]
 name = "wasm-fmt-wit"
-version = "0.2.1"
+version = "0.2.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f3571db98dd3b637c460b8dceeb6afccfbd70ab9d42f91fceb76bbc501d884a3"
+checksum = "e9f434252304302a17e4a0b834a5bb40005d7f14e0d86f5c94f43cfaa25d57d8"
 dependencies = [
  "wit-bindgen",
 ]
